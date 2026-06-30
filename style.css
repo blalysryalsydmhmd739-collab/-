@@ -1674,38 +1674,53 @@ footer {
     height: 18px;
 }
 
-/* Responsive Styles */
+/* ============================================================
+   RESPONSIVE STYLES — Navbar + Layout
+   ============================================================ */
+
+/* --- Tablet & below (≤ 1024px) --- */
 @media (max-width: 1024px) {
+
+    /* Hide desktop nav links */
     .header-nav {
         display: none;
     }
-    /* Show menu trigger on mobile — it occupies the 4th column alongside actions | logo */
-    .menu-trigger {
-        display: flex;
-        justify-content: flex-end;
-        padding: 8px;
-    }
-    /* Collapse hidden nav column: actions | logo | [nav=hidden] | menu-trigger → just 3 visual cols */
+
+    /* 3-column layout: [icons] [logo] [burger] */
     .header-container {
-        grid-template-columns: auto 1fr auto;
+        grid-template-columns: 1fr auto 1fr;
+        padding: 0 24px;
     }
-    /* header-actions stays in col 1, header-logo in col 2, menu-trigger jumps to col 3 */
+
+    /* Icons on the LEFT (col 1) */
     .header-actions {
         grid-column: 1;
         justify-content: flex-start;
-        gap: 16px;
+        gap: 20px;
     }
+
+    /* Logo centered (col 2) */
     .header-logo {
         grid-column: 2;
         text-align: center;
     }
-    /* nav is hidden but takes no space; menu-trigger takes col 3 */
+
+    /* Burger on the RIGHT (col 3) */
     .menu-trigger {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
         grid-column: 3;
+        padding: 8px 0 8px 8px;
+        color: var(--text-color);
     }
+
+    /* Product grid: 2 columns on tablet */
     .products-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    /* Brand story: stacked */
     .brand-story-grid {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -1713,6 +1728,8 @@ footer {
     .brand-story-image {
         order: -1;
     }
+
+    /* Product detail: stacked */
     .product-detail-layout {
         grid-template-columns: 1fr;
         gap: 50px;
@@ -1723,37 +1740,96 @@ footer {
     }
 }
 
+/* --- Mobile (≤ 768px) --- */
 @media (max-width: 768px) {
     :root {
-        --header-height: 70px;
+        --header-height: 64px;
     }
+
+    /* Tighter padding on mobile */
+    .header-container {
+        padding: 0 16px;
+        grid-template-columns: 1fr auto 1fr;
+    }
+
+    .header-actions {
+        gap: 14px;
+    }
+
+    .action-btn svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .menu-trigger svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Logo slightly smaller */
+    .header-logo .logo-link {
+        font-size: 28px;
+    }
+
+    /* Hero */
     .hero-title {
-        font-size: 42px;
+        font-size: 38px;
     }
     .hero-subtitle {
-        font-size: 16px;
+        font-size: 15px;
+        margin-bottom: 28px;
     }
+    .hero-cta {
+        padding: 12px 32px;
+        font-size: 14px;
+    }
+
+    /* Sections */
     .section-title {
-        font-size: 32px;
+        font-size: 30px;
     }
+    .catalog-section {
+        padding: 80px 16px 50px 16px;
+    }
+    .filter-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .sort-select-wrapper {
+        width: 100%;
+    }
+    .sort-select {
+        width: 100%;
+    }
+
+    /* Brand story */
     .brand-story {
-        padding: 80px 0;
+        padding: 70px 0;
     }
     .brand-story-title {
-        font-size: 36px;
+        font-size: 34px;
     }
+
+    /* Lookbook */
     .lookbook-section {
         padding: 60px 0;
     }
     .lookbook-card {
-        width: 280px;
+        width: 260px;
     }
+
+    /* Footer */
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    /* Cart */
     .cart-drawer {
         width: 100%;
     }
+
+    /* Gallery */
     .gallery-container {
         flex-direction: column-reverse;
     }
@@ -1765,25 +1841,88 @@ footer {
     .thumbnail-btn {
         width: 60px;
     }
+
+    /* Mobile nav drawer full-width feel */
+    .mobile-nav-drawer {
+        width: 280px;
+    }
 }
 
+/* --- Small Mobile (≤ 480px) --- */
 @media (max-width: 480px) {
+    :root {
+        --header-height: 60px;
+    }
+
+    .header-container {
+        padding: 0 12px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .action-btn {
+        padding: 6px;
+    }
+
+    .action-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .menu-trigger {
+        padding: 6px 0 6px 6px;
+    }
+
+    .header-logo .logo-link {
+        font-size: 26px;
+    }
+
+    /* Hero */
+    .hero-title {
+        font-size: 30px;
+    }
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    /* Products: 1 column */
     .products-grid {
         grid-template-columns: 1fr;
     }
+
+    /* Filter buttons wrap nicely */
+    .filter-groups {
+        gap: 8px;
+    }
+    .filter-btn {
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+
+    /* Footer */
     .footer-grid {
         grid-template-columns: 1fr;
     }
     .footer-bottom {
         flex-direction: column;
         text-align: center;
+        gap: 12px;
     }
+
+    /* Purchase controls */
     .purchase-controls {
         flex-direction: column;
         align-items: stretch;
     }
     .stepper-control {
         justify-content: center;
+    }
+
+    /* Mobile nav drawer full width on tiny screens */
+    .mobile-nav-drawer {
+        width: 100%;
     }
 }
 
