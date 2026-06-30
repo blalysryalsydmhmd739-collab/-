@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لمس | Lams - عبايات الفخامة الهادئة</title>
+    <meta name="description" content="تسوقي تشكيلة عبايات لمس الفاخرة. تصاميم راقية تجمع بين الحداثة والمظهر المحتشم الكلاسيكي بلمسة فنية وتفاصيل غنية.">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <!-- Header Left (Actions - RTL Mirrored: search & cart) -->
+            <div class="header-actions">
+                <button class="action-btn" id="search-trigger" aria-label="بحث">
+                    <!-- Search Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+                <button class="action-btn" id="cart-trigger" aria-label="سلة التسوق">
+                    <!-- Shopping Bag Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span class="cart-count-badge" id="cart-count">0</span>
+                </button>
+            </div>
+
+            <!-- Header Middle (Centered Logo) -->
+            <div class="header-logo">
+                <a href="#" class="logo-link">لمس</a>
+            </div>
+
+            <!-- Header Right (Navigation RTL) -->
+            <nav class="header-nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active" data-target="home">الرئيسية</a></li>
+                    <li><a href="#shop" class="nav-link" data-target="shop">تسوقي</a></li>
+                    <li><a href="#lookbook" class="nav-link" data-target="lookbook">تشكيلتنا</a></li>
+                    <li><a href="#about" class="nav-link" data-target="about">من نحن</a></li>
+                    <li><a href="#contact" class="nav-link" data-target="contact">تواصلي</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Trigger (hidden on desktop, shown on mobile in nav's place) -->
+            <button class="menu-trigger" id="mobile-menu-trigger" aria-label="القائمة">
+                <!-- Menu Icon SVG -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="search-close" id="search-close" aria-label="إغلاق">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <div class="search-form">
+            <input type="text" class="search-input" id="search-input" placeholder="ابحثي عن العباية المفضلة..." autocomplete="off">
+            <p class="search-helper">اضغطي Enter للبحث، أو Esc للإغلاق</p>
+        </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+        <div class="mobile-nav-header">
+            <span class="logo-link" style="font-size: 26px;">لمس</span>
+            <button class="mobile-nav-close" id="mobile-nav-close" aria-label="إغلاق">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#" class="mobile-nav-link" data-target="home">الرئيسية</a></li>
+            <li><a href="#shop" class="mobile-nav-link" data-target="shop">تسوقي</a></li>
+            <li><a href="#lookbook" class="mobile-nav-link" data-target="lookbook">تشكيلتنا</a></li>
+            <li><a href="#about" class="mobile-nav-link" data-target="about">من نحن</a></li>
+            <li><a href="#contact" class="mobile-nav-link" data-target="contact">تواصلي</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        
+        <!-- 1. Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="hero_bg.png" alt="خلفية عبايات لمس الفاخرة - نسيج حرير برونزي هادئ">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <h1 class="hero-title">لمسة من الفخامة الهادئة</h1>
+                <p class="hero-subtitle">عبايات مصممة بعناية لإطلالة عصرية وأنيقة تفوق التوقعات</p>
+                <a href="#shop" class="hero-cta">تسوقي المجموعة</a>
+            </div>
+        </section>
+
+        <!-- 2. Featured Collection Section -->
+        <section class="catalog-section" id="shop">
+            <div class="section-intro reveal">
+                <span class="section-subtitle">إصداراتنا الحصرية</span>
+                <h2 class="section-title">التشكيلة المختارة</h2>
+            </div>
+
+            <!-- Filter & Sort Bar -->
+            <div class="filter-bar reveal">
+                <!-- Category Tabs -->
+                <div class="filter-groups" id="category-filters">
+                    <button class="filter-btn active" data-category="all">الكل</button>
+                    <button class="filter-btn" data-category="classic">كلاسيك</button>
+                    <button class="filter-btn" data-category="daily">يومي</button>
+                    <button class="filter-btn" data-category="sets">أطقم</button>
+                </div>
+
+                <!-- Sort Selector -->
+                <div class="sort-select-wrapper">
+                    <select class="sort-select" id="sort-select" aria-label="ترتيب المنتجات">
+                        <option value="default">الترتيب الافتراضي</option>
+                        <option value="price-asc">السعر: من الأقل للأعلى</option>
+                        <option value="price-desc">السعر: من الأعلى للأقل</option>
+                        <option value="newest">الأحدث وصولاً</option>
+                        <option value="popular">الأكثر مبيعاً</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="products-grid reveal" id="products-grid">
+                <!-- Dynamically populated by JS -->
+            </div>
+        </section>
+
+        <!-- 3. Brand Story Section -->
+        <section class="brand-story" id="about">
+            <div class="brand-story-grid">
+                <!-- Left: Typography Content -->
+                <div class="brand-story-content reveal">
+                    <h2 class="brand-story-title">حكايتنا</h2>
+                    <div class="brand-story-divider"></div>
+                    <p class="brand-story-p">
+                        نؤمن في "لمس" بأن الأناقة لا تحتاج إلى الصخب. وُلدت علامتنا التجارية من الرغبة في إعادة تعريف الأزياء المحتشمة بأسلوب عصري يجمع بين البساطة المطلقة والفخامة الخالدة، لنمنح المرأة لمسة ثقة راقية تناسب تفاصيل يومها ومناسباتها المميزة.
+                    </p>
+                    <p class="brand-story-p">
+                        ننتقي في معاملنا أجود خامات الأقمشة اليابانية والفرنسية، ونعالجها بدقة متناهية بأيدي أمهر الحرفيين المحليين. نهتم بكل غرزة، وقصة، وتفصيل صغير، لنقدم عبايات تتحدث لغة الجودة والتميز وتصمد أمام اختبار الزمن.
+                    </p>
+                    <p class="brand-story-p">
+                        تصاميمنا هي ترجمة بصرية لمفهوم "الفخامة الهادئة" — خطوط نظيفة، انسيابية ساحرة، وتناغم لوني فريد مستوحى من درجات الطبيعة الهادئة، لتبرز جمالك الطبيعي وتمنحك حضوراً واثقاً لا يغيب عن الذاكرة.
+                    </p>
+                </div>
+                <!-- Right: Editorial Image -->
+                <div class="brand-story-image reveal">
+                    <img src="IMG-20260630-WA0021.jpg" alt="عباية لمس البرونزية المنقوشة - حكايتنا">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Lookbook / Editorial Strip -->
+        <section class="lookbook-section" id="lookbook">
+            <div class="lookbook-header reveal">
+                <span class="section-subtitle">إلهام بصري</span>
+                <h2 class="section-title">دفتر الإطلالات</h2>
+            </div>
+            
+            <div class="lookbook-scroll-container" id="lookbook-scroll">
+                <div class="lookbook-track">
+                    <div class="lookbook-card reveal">
+                        <img src="IMG-20260630-WA0025.jpg" alt="عباية كريمي مطرزة بالذهب - خريف ٢٠٢٦">
+                        <div class="lookbook-overlay">
+                            <span class="lookbook-caption">خريف ٢٠٢٦</span>
+                        </div>
+                    </div>
+                    <div class="lookbook-card reveal">
+                        <img src="IMG-20260630-WA0024.jpg" alt="عباية صيفية مقلمة - خريف ٢٠٢٦">
+                        <div class="lookbook-overlay">
+                            <span class="lookbook-caption">خريف ٢٠٢٦</span>
+                        </div>
+                    </div>
+                    <div class="lookbook-card reveal">
+                        <img src="IMG-20260630-WA0023.jpg" alt="طقم عباية ماربل - خريف ٢٠٢٦">
+                        <div class="lookbook-overlay">
+                            <span class="lookbook-caption">خريف ٢٠٢٦</span>
+                        </div>
+                    </div>
+                    <div class="lookbook-card reveal">
+                        <img src="IMG-20260630-WA0022.jpg" alt="عباية اليومية المخططة - خريف ٢٠٢٦">
+                        <div class="lookbook-overlay">
+                            <span class="lookbook-caption">خريف ٢٠٢٦</span>
+                        </div>
+                    </div>
+                    <div class="lookbook-card reveal">
+                        <img src="IMG-20260630-WA0021.jpg" alt="العباية البرونزية المنقوشة - خريف ٢٠٢٦">
+                        <div class="lookbook-overlay">
+                            <span class="lookbook-caption">خريف ٢٠٢٦</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Newsletter / Closing Section -->
+        <section class="newsletter" id="contact">
+            <div class="newsletter-container reveal">
+                <h2 class="newsletter-title">انضمي لعائلة لمس</h2>
+                <p class="newsletter-desc">اشتركي في نشرتنا البريدية لتكوني أول من يطّلع على مجموعاتنا الجديدة، والعروض الحصرية، ودفاتر الإلهام الموسمية.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="عنوان بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+                    <button type="submit" class="newsletter-submit">اشتراك</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer>
+        <div class="footer-grid">
+            <!-- Col 1: Brand Info -->
+            <div class="footer-col reveal">
+                <span class="logo-link" style="font-size: 28px; margin-bottom: 10px;">لمس</span>
+                <p class="footer-text">صياغة عصرية لمفهوم الفخامة المحتشمة. عبايات ترتديها المرأة لتعبّر عن شخصيتها الفريدة بهدوء ووقار.</p>
+            </div>
+            
+            <!-- Col 2: Quick Links -->
+            <div class="footer-col reveal reveal-delay-1">
+                <h3 class="footer-title">روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">الرئيسية</a></li>
+                    <li><a href="#shop" class="footer-link">تسوقي العبايات</a></li>
+                    <li><a href="#lookbook" class="footer-link">تشكيلتنا الموسمية</a></li>
+                    <li><a href="#about" class="footer-link">عن علامتنا التجارية</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Customer Service -->
+            <div class="footer-col reveal reveal-delay-2">
+                <h3 class="footer-title">خدمة العملاء</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">سياسة الشحن والتوصيل</a></li>
+                    <li><a href="#" class="footer-link">الاسترجاع والاستبدال</a></li>
+                    <li><a href="#" class="footer-link">دليل المقاسات التفصيلي</a></li>
+                    <li><a href="#" class="footer-link">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Social & Follow -->
+            <div class="footer-col reveal reveal-delay-3">
+                <h3 class="footer-title">تابعينا</h3>
+                <p class="footer-text" style="font-size: 13px; margin-bottom: 8px;">كوني قريبة من كواليس التصميم والإصدارات القادمة:</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="انستغرام">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 11c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2zm7.5-3.5c0 .28-.22.5-.5.5h-2c-.28 0-.5-.22-.5-.5v-2c0-.28.22-.5.5-.5h2c.28 0 .5.22.5.5v2zm-2.5 8c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3zm5-5.5v7c0 2.21-1.79 4-4 4h-8c-2.21 0-4-1.79-4-4v-7c0-2.21 1.79-4 4-4h8c2.21 0 4 1.79 4 4z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="سناب شات">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-1.2 0-2.4.4-3.4 1.1C7 5.2 6.1 6.8 6.1 8.6c0 1.1.3 2.1.8 3-.4.3-.8.6-1.2 1-.5.5-.9 1.1-.9 1.8 0 1.5 1.5 2.5 3 2.1 0 .2.1.4.2.6.4.8 1.4 1.4 2.4 1.5.5.3 1.1.4 1.6.4s1.1-.1 1.6-.4c1-.1 2-.7 2.4-1.5.1-.2.2-.4.2-.6 1.5.4 3-.6 3-2.1 0-.7-.4-1.3-.9-1.8-.4-.4-.8-.7-1.2-1 .5-.9.8-1.9.8-3 0-1.8-.9-3.4-2.5-4.5C14.4 3.4 13.2 3 12 3z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="بينترست">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2C6.48 2 2 6.48 2 12c0 4.22 2.62 7.82 6.35 9.29-.1-.79-.19-2 .04-2.86.21-.78 1.34-5.69 1.34-5.69s-.34-.69-.34-1.71c0-1.6 1-.78 1-2.92 0-1.38-.85-2.5-2.07-2.5-1.22 0-2.22 1.12-2.22 2.5 0 .69.26 1.43.59 1.83.07.08.08.15.06.23l-.22.9c-.04.15-.12.18-.27.12-1-.46-1.62-1.92-1.62-3.1 0-2.52 1.83-4.83 5.27-4.83 2.77 0 4.92 1.97 4.92 4.6 0 2.75-1.73 4.97-4.14 4.97-.81 0-1.57-.42-1.83-.92l-.5 1.9c-.18.69-.67 1.55-.99 2.08 1.1.34 2.27.53 3.48.53 5.52 0 10-4.48 10-10S17.52 2 12 2z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p class="copyright">جميع الحقوق محفوظة &copy; ٢٠٢٦ لمس (Lams). صُنع بكل حب وفخر.</p>
+            
+            <div class="payment-methods">
+                <!-- SVG Payment Methods -->
+                <!-- Mada (custom styling or representation) -->
+                <span style="font-size: 11px; font-weight: bold; color: var(--dark-muted); border: 1px solid var(--dark-border); padding: 2px 6px; border-radius: 3px;">مدى</span>
+                <!-- Visa -->
+                <span style="font-size: 11px; font-weight: bold; color: var(--dark-muted); border: 1px solid var(--dark-border); padding: 2px 6px; border-radius: 3px;">VISA</span>
+                <!-- Mastercard -->
+                <span style="font-size: 11px; font-weight: bold; color: var(--dark-muted); border: 1px solid var(--dark-border); padding: 2px 6px; border-radius: 3px;">MC</span>
+                <!-- Apple Pay -->
+                <span style="font-size: 11px; font-weight: bold; color: var(--dark-muted); border: 1px solid var(--dark-border); padding: 2px 6px; border-radius: 3px;">Apple Pay</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Slide-In Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2 class="cart-title">سلة التسوق</h2>
+            <button class="cart-close-btn" id="cart-close-btn" aria-label="إغلاق السلة">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Cart Items List Container -->
+        <div class="cart-items-list" id="cart-items-container">
+            <!-- Populated dynamically via JS -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span class="cart-subtotal-label">المجموع الفرعي:</span>
+                <span class="cart-subtotal-value" id="cart-subtotal">0 ج.م</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <!-- 5. Product Detail View Template (Transitions full-screen on select) -->
+    <div class="product-detail-view" id="product-detail-view">
+        <!-- Sticky header for returning back to catalogue -->
+        <div class="product-detail-nav">
+            <button class="back-btn" id="product-detail-back">
+                <!-- Back Arrow SVG (Mirrored for RTL) -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+                <span>العودة للتسوق</span>
+            </button>
+            <span class="logo-link" style="font-size: 24px; pointer-events: none;">لمس</span>
+            <div style="width: 80px;"></div> <!-- visual balance spacer -->
+        </div>
+
+        <!-- Dynamic Product Detail Grid -->
+        <div class="product-detail-layout" id="product-detail-layout">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </div>
+
+    <!-- Toasts notifications (Added to cart, item removed, etc) -->
+    <div class="toast" id="toast">
+        <!-- SVG Check Circle -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="toast-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <span id="toast-message">تمت إضافة المنتج إلى السلة بنجاح.</span>
+    </div>
+
+    <!-- Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
+
+
